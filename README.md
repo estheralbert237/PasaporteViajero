@@ -1,5 +1,5 @@
 # PasaporteViajero
-Este será el repositorio de la aplicación Pasaporte Viajero
+
 Aplicación para gestionar los viajes del usuario
 
 ## Objetivo
