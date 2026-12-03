@@ -10,3 +10,6 @@ La aplicación Pasaporte Viajero será una aplicación que permitirá al usuario
 MySQL
 Flask
 HTML y CSS
+
+## Estado del proyecto
+Primer trimestre: análisis y diseño
